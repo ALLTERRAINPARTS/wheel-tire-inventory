@@ -3188,7 +3188,7 @@
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.pl-ZG0IHTCy6PfUTHeyHLwHaHa&w=500&h=500&c=7",
   "title": "AMS Bite MX 90/100-16 Rear (1407-376) - American M",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3198,14 +3198,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.MMGwYBfKYhO3PSutAvnjFQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/03130819.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "LB05E": {
   "url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/7a7ce04a4e4471720fdaaddc84ae32a4fac4c94bb43d0f403e2e788b7a8b3df8/i-img900x599-17971302906517okrkon5029.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIF.EF9ZA10HzHZdtMkXSZx6lA&w=500&h=500&c=7",
   "title": "Yahoo!オークション - NGK 4X-4400 NGKプラグキャップ LB05E 8332 x",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3215,14 +3217,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.JEyvsaIbOnxmhAnj3sUD9wHaH1&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/LB05E.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BR8ECS": {
   "url": "https://ski-doo-shop.brp.com/media/catalog/product/5/1/512060029.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=630&width=1200&canvas=1200:630",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.2Cn8d60QNQLR7_Cd6BRRCAHaD4&w=500&h=500&c=7",
   "title": "NGK BR8ECS (0,8mm gap) Nickel Spark plug 512060029",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3232,14 +3236,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.siWFxQim--vtt21KcyTWVAHaGH&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BR8ECS.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "LFR-6A000-00-00": {
   "url": "https://i.pinimg.com/originals/c6/04/65/c604655b407923d0ca30b91e4fcbb884.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.DWdiU5yQ5ckw2gtfxEfE5AHaFj&w=500&h=500&c=7",
   "title": "LFR-6A000-00 Lfr6a-00 Ngk 10pk | Yamaha, Yamaha pa",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3249,22 +3255,26 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.PZbqrfq3lIEDjgjc1aOs9gHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/LFR-6A000-00-00.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "B6HS": {
   "url": "https://www.racing-planet.co.uk/images/gross/B6HS_zuendkerze_NGK_B6HS_shop.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.FZAUFcAuets7cRZhamLdkAHaFj&w=500&h=500&c=7",
   "title": "380007A-TR Мастеркит honda cr-v / m4ta / mdma / | ",
   "confidence": "high",
-  "status": "found",
-  "alts": []
+  "status": "applied",
+  "alts": [],
+  "image": "img/B6HS.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "IZFR6F-11": {
   "url": "https://cdn11.bigcommerce.com/s-coxd9/images/stencil/1280x1280/products/283365/875058/ngk-spark-plug-izfr6f-11-2008-2009-kawasaki-vn-2000-h-vulcan-classic-1__52629.1773433020.jpg?c=2",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Hal1EVYmtDcDVaz0TypTZwHaHa&w=500&h=500&c=7",
   "title": "NGK Spark Plug IZFR6F-11 2008-2009 Kawasaki VN 200",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3274,14 +3284,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.mLmNCe1owMNO57x5phFNVwHaHn&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/IZFR6F-11.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "2-MR9F": {
   "url": "https://cdn11.bigcommerce.com/s-gbineqdxx8/images/stencil/original/products/228995/417866/Ngk-95884-Mr9F-Nickel-Spark-Plug_405868__82639.1776824257.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.bRziN_65f0g4PsTaZPdlRAHaEt&w=500&h=500&c=7",
   "title": "NGK 95884 Mr9F Nickel Spark Plug | Powersport Junk",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3291,14 +3303,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.MuJ0hzWa3PPzwhWcNOyM4QAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/2-MR9F.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR9EIX": {
   "url": "https://www.dynamic-jet.com/9310-medium_default/ngk-iridium-cr9eix-spark-plug-for-kawasaki-4t-and-yamaha-4t.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.leC0PCRlDnYTSyVSxD4WFwHaHa&w=500&h=500&c=7",
   "title": "NGK Iridium CR9EIX spark plug for Kawasaki STX/SXR",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3308,14 +3322,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.J3yugJv1dSG9IFdvNU5i8AHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR9EIX.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "94701-00444-00": {
   "url": "https://cdn.boats.net/cdn-cgi/image/width=320,quality=auto,fit=scale-down,format=auto/MTA/pi/5/MTc3NDAxMTE-59247cf5.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.RK1sFlJz9feQetY6GDTIZAAAAA&w=500&h=500&c=7",
   "title": "YAMAHA OEM NGK-LMAR8E-J NICKEL SPARK PLUG - 94701-",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3325,14 +3341,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.rxaeSFnnZ5i05Xgdv651GwHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/94701-00444-00.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "532-0151": {
   "url": "https://cdn11.bigcommerce.com/s-23337/images/stencil/1280x1280/products/1173939/1384122/acf9-60e84bff2513a__50179.1657305179.png?c=2",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.5uQZQrPw1HX4i0anh-BnSwHaKC&w=500&h=500&c=7",
   "title": "Open Trail - Wheel Spacer 1.5\" 4/156 Stud: 12mm X ",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3342,14 +3360,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.V1Q5muOkOh5wdJBNvynb1gHaGW&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/532-0151.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "532-0156": {
   "url": "https://i.ebayimg.com/images/g/hzsAAOSwYxxmPqur/s-l400.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.AijNr6y8XhdKs1G8l231vAAAAA&w=500&h=500&c=7",
   "title": "Open Trail - AC-06656-1BK - WHEEL SPACER 1.5\" 4/13",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3359,14 +3379,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.ll4GxQ2HVEdPF2r1-j3FXAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/532-0156.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "532-0159": {
   "url": "https://cdn.mxlocker.com/7KvzZ7JGd9dc6LLqlnOkjfAVwOh1/products/sfs7TwJ06kKJEmjZG78U/image156662273374_0_1738254465469_1920x2560?width=1000&t=1000x1000&optimizer=image&height=1000",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.V1Q5muOkOh5wdJBNvynb1gHaGW&w=500&h=500&c=7",
   "title": "OPEN TRAIL Wheel Spacer 1.5\" 4/156 STUD: 12MM X 1.",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3376,14 +3398,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.812n5T8EYq2Ct9zXxoi_SAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/532-0159.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "41009-0001": {
   "url": "https://cdn.partzilla.com/cdn-cgi/image/width=320,quality=75,fit=scale-down,format=auto/MTE/pi/8/MTA1MzkwOTE-8a9ae595.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.GeXZfDXNydPSMxaiba_1FgAAAA&w=500&h=500&c=7",
   "title": "KAWASAKI OEM TIRE FRONT 90/9021 DUNLOP - 41009-000",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3393,7 +3417,9 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.fhd7sM7D3qcHQTiLHo3rYQHaE8&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/41009-0001.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "FALCON-TIRE-GT": {
   "url": "https://79bikes.cz/app/uploads/2025/12/DSC00267.jpg",
@@ -3417,7 +3443,7 @@
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.DllfogBcuBxJO-JJqJCRRAAAAA&w=500&h=500&c=7",
   "title": "BATTERY,SEALED,8AH YTX9-BS YTX9BS T2500183 - TT250",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3427,14 +3453,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.njN-R4YJVinADMe_ySttZQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T2500183.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BTX-20HL0-00-00": {
   "url": "https://cdn11.bigcommerce.com/s-ztr3z4ue/images/stencil/1280x1280/products/19853/31134/BTX-20HL0-00-00.jpg&width_940&height_940&quality_0__37574.1731793391.jpg?c=2",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.xUFYffHb16SJr8Pxww0mjAHaHa&w=500&h=500&c=7",
   "title": "YAMAHA OEM BS SLA BTX20HL Battery BTX-20HL0-00-00",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3444,14 +3472,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.4UE0sfmUMY_Skh0mNDYUuQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BTX-20HL0-00-00.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "31500-MCA-003AH": {
   "url": "https://www.wholesalebatteriesdirect.com/98568-pdt_540/Honda-31500-MCA-003AH-Heavy-Duty-AGM-Quad-ATV-Replacement-Battery.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.y3YpFxt8bkbDt2omjPXTJAHaHa&w=500&h=500&c=7",
   "title": "Honda 31500-MCA-003AH Heavy Duty Sealed Maintenanc",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3461,14 +3491,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.7Y0YmYQRHWPYe3t0pC881AHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/31500-MCA-003AH.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "32SF36": {
   "url": "https://i.ebayimg.com/images/g/HQQAAeSwJaRqVZ9Y/s-l1600.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Yc6UrGPnrB6LNAr6K08IRgHaHa&w=500&h=500&c=7",
   "title": "Dunlop - 45162233 - D606 Rear Tire, 120/90-18 for ",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3478,14 +3510,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.q0vBjPsE861IB09VAe4e0gHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/32SF36.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BR8ECM": {
   "url": "https://www.bickers-online.co.uk/images/ngk-br8ecm-spark-plug-3035-p25758-80475_image.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.GZJuhRij-KXjDIXaJU_obwHaHa&w=500&h=500&c=7",
   "title": "NGK BR8ECM Spark Plug (3035)",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3495,7 +3529,9 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.C-mkkEnib2YUPQg70S4AgAHaFV&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BR8ECM.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "V06-1580P4005GB": {
   "url": "https://ruggedterrain.com/cdn/shop/files/V06-A2-GB-Valor-Offroad-1000x1000.png?v=1767278860&width=720",
@@ -3519,7 +3555,7 @@
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Ay45C-vRb1nlA3QbjYMdEAHaHa&w=500&h=500&c=7",
   "title": "EFX MotoRally UTV / ATV Tires 8 Ply - 32x10-15 MY-",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3529,14 +3565,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.choinPk9q7gHFnpCWmtu_AHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/MY-32-10-15.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "RCB14AA2": {
   "url": "https://cdn11.bigcommerce.com/s-gbineqdxx8/images/stencil/original/products/188503/349152/Parts-Unlimited-Battery-Yb14A-A2-RCB14A-A2_188609__00055.1774764296.png",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.qubKXrjnFeMRSnjEuFcCRQHaGn&w=500&h=500&c=7",
   "title": "PARTS UNLIMITED RCB14A-A2 Battery - YB14A-A2 | Pow",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3546,7 +3584,9 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.Dz78zEbEnE_U4dE4BR6mXAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/RCB14AA2.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "U698210": {
   "url": "https://motorado.sk/image/cache/catalog/produkty/ND/Pneu/zadna-pneumatika-dunlop-geomax-AT82-640314-910x1155.jpg",
@@ -3570,7 +3610,7 @@
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.qw5yEuyJc_grjLRIcU12eAHaHa&w=500&h=500&c=7",
   "title": "New Dunlop AT82 120/90-18 - U698220",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3580,14 +3620,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.BkWjRI5-K9rJQ8I_aOA0xwHaHI&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/U698220.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T2507730": {
   "url": "https://www.youlesmotorcycles.com/images/detailed/18238/T2507730_2_20240109_2331_32483.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.eDAvEKQ58uSGJDeepVmKMQHaHa&w=500&h=500&c=7",
   "title": "BATTERY, LITHIUM ION, 8AH SUPERCEDED BY T2508811 -",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3597,22 +3639,26 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.XTP4rOIGMT1mHbFEULANGgHaFt&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T2507730.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BR9ECSIX-5": {
   "url": "https://www.dreamcyclescanada.com/images/product/6883.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.WExmpQkHngL67Yt6be12ogAAAA&w=500&h=500&c=7",
   "title": "Box of 10 Genuine NGK 6669 BR9ECS-5 Nickel Spark P",
   "confidence": "high",
-  "status": "found",
-  "alts": []
+  "status": "applied",
+  "alts": [],
+  "image": "img/BR9ECSIX-5.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CPR6EB9": {
   "url": "https://www.bts24.co.uk/images/product_images/popup_images/rp/cpr6eb-9.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.crgijETqfNPqwGGai8SAUgHaHa&w=500&h=500&c=7",
   "title": "spark plug NGK CPR6EB-9 CPR6EB-9 - 7,57 GBP",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3622,14 +3668,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.dnmV3BbpFs8CrTsADvQhnQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CPR6EB9.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR7EK": {
   "url": "https://images.cmsnl.com/img/products/spark-plugcr7ek_bigCR7EK-01_dc66.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.rEFS7F3oUoIaHabjJPQ1yAHaFj&w=500&h=500&c=7",
   "title": "CR7EK: SPARK PLUG,CR7EK Kawasaki - buy the CR7EK a",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3639,14 +3687,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.oa16n_4CIFEteDTh2TXeqAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR7EK.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BR6HSA": {
   "url": "https://scooterhouse.net/image/cache/catalog/data/1496-0-1000x1000-product_popup-1001.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.RBlIARIMuFFBZTZZ4TPaywHaHa&w=500&h=500&c=7",
   "title": "Spark plug -NGK- BR6HSA 4296",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3656,14 +3706,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.rjH5kq9f50Cn1usMiQ1l8wAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BR6HSA.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "31911-KSK-731": {
   "url": "https://makinaparts.com/95-172-large/31911ksk731-spark-plug-br9egn8-honda-cr250.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.3iJgz4NkKjkWWWE0tlTLJwAAAA&w=500&h=500&c=7",
   "title": "31911KSK731 Spark plug BR9EG-N-8 Honda CR 250",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3673,14 +3725,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.LTsB57GjJYfNc6BdgfU6XwHaFj&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/31911-KSK-731.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR9EH9": {
   "url": "https://mototecusa.com/thumbnail.asp?file=https://www.scooterworks.com/cdn/shop/files/450216_62818e9a-b9c8-4dde-a94e-6ef70878181a.jpg&maxx=500&maxy=0",
   "thumb": "https://tse1.mm.bing.net/th?id=OIF.a%2b2p%2fdUypvgyhVKmdcI9yQ&w=500&h=500&c=7",
   "title": "NGK CR9EH-9 Spark Plug-145-76",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3690,14 +3744,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.aKkb_t2kXnnTie13J9glKwHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR9EH9.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "DCPR7EIX": {
   "url": "https://sparkplugs.pk/wp-content/uploads/2025/02/NGK-DCPR7EIX-Iridium-IX-Spark-Plug-IXU22-Cross-Reference-600x600.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Dm-y73Fa3xH4ov8BAzO08wHaHa&w=500&h=500&c=7",
   "title": "NGK 3144 DCPR7EIX Iridium IX Spark Plugs",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3707,14 +3763,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.SQ0_vd8if4QzHDntaiKjeAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/DCPR7EIX.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "31917-MKC-A01": {
   "url": "https://down-id.img.susercontent.com/file/7f9a571c7a38743a4fd51b7beaa1c973",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.f5pXHHo4dDpP1Rt76qHJcwHaHa&w=500&h=500&c=7",
   "title": "Jual 31917-MKC-A01 Busi NGK Spark Plug CR6HSB-9 Ho",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3724,14 +3782,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.hxl52F00LSGS32iDxXMi0QHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/31917-MKC-A01.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "98059-57916": {
   "url": "https://down-vn.img.susercontent.com/file/sg-11134201-7rd3r-lvuo9ruy3h6qaf",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.ie5zXNVLx_Ry7dPLx9iu0AHaHa&w=500&h=500&c=7",
   "title": "Bugi HONDA (CR7EH9)(NGK) AIR BLADE 110 / CLICK 110",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3741,14 +3801,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.QCa0NRwBBVVRpqn6xZTnMQHaJ4&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/98059-57916.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "87-4447": {
   "url": "http://www.powersportsuperstore.com/cdn/shop/files/fd7c03b9fd69e662cc5aac28fad3b999_41049b14-52f7-44cf-b1c9-8d4f78c5ccf1.jpg?v=1764662412",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.albIyiSVuLQ2oY5LbYzADAHaNv&w=500&h=500&c=7",
   "title": "Shinko 87-4447 SR241 Series Front/Rear Tire - 2.75",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3758,14 +3820,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.jDUnTzCUUIDwcxvIFKm53wHaQE&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/87-4447.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "67040451A": {
   "url": "https://shop-ps.ducatimilano.com/1244-large_default/ngk-spark-plug-ducati-mar9a-j-67040451a.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.1rRcZ76oFg0ybcmT0PXr8AHaJo&w=500&h=500&c=7",
   "title": "NGK Spark Plug Ducati MAR9A J-67040451A",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3775,14 +3839,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.Iz5J_9ZFKv3uTG6tyXVWjgHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/67040451A.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR8HSA": {
   "url": "https://images.cmsnl.com/img/products/ngk-sparkplug-cr8hsa_bigCR8HSA-01_6734.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.wnj2wqDMRRzSIU_v9_bLXgHaFj&w=500&h=500&c=7",
   "title": "CR8HSA: NGK SPARK-PLUG CR8HSA Kawasaki - buy the C",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3792,22 +3858,26 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.M4mlnrfcPDQXKCDfFgnHoQHaHj&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR8HSA.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "D8HA": {
   "url": "https://cdn11.bigcommerce.com/s-gbineqdxx8/images/stencil/original/products/177985/329659/Ngk-Spark-Plugs-Spark-Plug-D8Ha-7112_178092__78075.1774709076.png",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.F23hEmPFYOeW58IpPFuVbQAAAA&w=500&h=500&c=7",
   "title": "Kawasaki Siapkan TR Series, Siap Masuk Segmen Scra",
   "confidence": "high",
-  "status": "found",
-  "alts": []
+  "status": "applied",
+  "alts": [],
+  "image": "img/D8HA.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "98079-5814E": {
   "url": "https://i.ebayimg.com/images/g/jVYAAeSwl4xpjegG/s-l1600.png",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.ivsiiwd0NCK4_oSY70AZ0wHaFj&w=500&h=500&c=7",
   "title": "NOS Honda NGK BKR8E-11 Spark Plugs 2000-2007 XR650",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3817,14 +3887,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.eR11GregyGJQCpNNUgOEDgAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/98079-5814E.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "98079-5917U": {
   "url": "https://www.smxoffroad.com/cdn/shop/files/37-fr9bi-11.jpg?v=1775802888&width=3840",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.dGVpRKWHFj3Qp_7Qo_YTJAHaHa&w=500&h=500&c=7",
   "title": "NGK SPARK PLUG FR9BI-11 4709 – SMXOFFROAD Ltd",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3834,14 +3906,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.Brb_21OZIvr0EvP4cPUFsAHaFM&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/98079-5917U.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BP8ES": {
   "url": "https://www.racing-planet.com/images/gross/47/BP8ES_1_NGK.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.PvwbNz76XAWKsrBhP0lXGQHaFj&w=500&h=500&c=7",
   "title": "Spark plug NGK BP8ES",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3851,14 +3925,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.-5VxQMYoE1Vy2U-uAmQnFQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BP8ES.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BPR7HS": {
   "url": "https://www.racingplanetusa.com/images/gross/BPR7HS_zuendkerze_NGK_BPR7HS_shop.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.uj3Xgbn8Opg8-QNi3FEY-QHaFj&w=500&h=500&c=7",
   "title": "Spark plug NGK BPR7HS | Scooter Parts | Racing Pla",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3868,14 +3944,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.VNZNkAPvXw8ktHG95k0KqAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BPR7HS.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BR10ES": {
   "url": "https://www.racing-planet.com/images/gross/47/BR10ES_zuendkerze_NGK_BR10ES_shop.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.c6pwlIfeDD2AaMt9Dez_OwHaFj&w=500&h=500&c=7",
   "title": "Spark plug NGK BR10ES",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3885,14 +3963,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.KDhS6y29UZRQiAucLwv1iQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BR10ES.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BR7ES": {
   "url": "https://cdn11.bigcommerce.com/s-cgmsshkst1/images/stencil/1280x1280/products/73801/541146/NGK-SPARK-PLUGS-5122-Ngk-Spark-Plugs-Spark-Plug-Br7Es-5122_316435__01250.1769402190.jpg?c=1",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.zXcWFLGgFoTz78g6vi3gRgHaHa&w=500&h=500&c=7",
   "title": "NGK SPARK PLUGS 5122 Spark Plug Ngk 087295151228",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3902,14 +3982,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.s1ATwTCo9P8of9vrNEOYrwHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BR7ES.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR7E": {
   "url": "https://images.cmsnl.com/img/products/ngk-spark-plug-cr7e_mediumCR7E-01_0a05.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Q7YgZOjLiSXPjI7mN98geAHaFk&w=500&h=500&c=7",
   "title": "CR7E: Ngk Spark-plug Cr7e Kawasaki - buy the CR7E ",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3919,14 +4001,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.OpFR-BJY4zl_4gN5KD1AIQHaHt&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR7E.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR9EIA9": {
   "url": "https://cdn11.bigcommerce.com/s-coxd9/images/stencil/1280x1280/products/120346/520869/ngk_CR9EIA-9_spark_plug__52652.1680213442.jpg?c=2",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.oAYazAb9pOqZYpDf6pnDLgHaHa&w=500&h=500&c=7",
   "title": "NGK Iridium IX Spark Plug CR9EIA-9 Kawasaki Z900 2",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3936,14 +4020,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.SIEKEPNChdo0GLyggEmP2wHaHB&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR9EIA9.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "2-DR8EA": {
   "url": "https://mericapowersports.com/cdn/shop/files/137-1064065-sw-sd-00c163137d0560e591d9322e4c95c74deb1ebe80-2.jpg?v=1768243641&width=1946",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.k12WJ5dEsVpF4en2HXAmpQHaNt&w=500&h=500&c=7",
   "title": "New Genuine NGK 7162 Spark Plug DR8EA – Merica Pow",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3953,14 +4039,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIF.U6PkG9tXxUlJVWHmUNZ9Mw&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/2-DR8EA.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR9EB": {
   "url": "https://images.cmsnl.com/img/products/plugsparkcr9ebngk_big920700002-01_e5e1.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.u0EhXON6Ojo0Cmn04aYRIgHaFj&w=500&h=500&c=7",
   "title": "920700002: PLUG-SPARK,CR9EB(NGK) Kawasaki - buy th",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3970,14 +4058,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.FtXgfzGtErOTXz4vk4e4DQAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR9EB.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "31909-MJP-G51": {
   "url": "https://www.nt1100shop.com/151-large_default/honda-silmar8a9s-spark-plug.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.LfS-zCSrUtAStBixu7WrGQHaHa&w=500&h=500&c=7",
   "title": "Honda SILMAR8A9S Spark Plug for Honda NT1100",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -3987,14 +4077,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.bFAppVQ9M0E76V7ja4c2kQHaE8&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/31909-MJP-G51.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "2-BR9ES": {
   "url": "https://i.ebayimg.com/images/g/~tcAAOSw-4BXaU5Y/s-l1600.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIF.gv%2bjHW%2bSAbkbCmdvW7rZEQ&w=500&h=500&c=7",
   "title": "1x NGK Spark Plug for ITALJET 50cc Jetset 50 2T 01",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4004,14 +4096,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.6ImLOtAlz0RdBy2yMKcgJwHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/2-BR9ES.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "03201146": {
   "url": "https://i.ebayimg.com/images/g/ew4AAeSwuS1q04Yr/s-l225.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.OfI-UQ37lI-pez5Sz5jEjAAAAA&w=500&h=500&c=7",
   "title": "Moose Racing - 1017-360 - Rattler Front/rear Tires",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4021,14 +4115,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.qRFdoX9kgiJenxp9fDFZ0wHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/03201146.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "03201475": {
   "url": "https://tirewiz.com/images/products/TN_ROCTANESTX.JPG",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.XuaSOlSt2fcE2-ppzm-TNQAAAA&w=500&h=500&c=7",
   "title": "32X10R15-8 HIGH LIFTER ROCTANE STX (STICKY COMPOUN",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4038,14 +4134,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.H_fUWjNA--GH65v7igzMHwAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/03201475.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "03120377": {
   "url": "https://www.mxclutch.com/wp-content/uploads/2025/9/1757666035/dunlop-tire-mx53-60-100-12-45236955-1757666038.webp-800x800.webp",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.HfzrC3NreRDPuGynhgHbZgHaHa&w=500&h=500&c=7",
   "title": "DUNLOP Tire - MX53 - 60/100-12 45236955 - mxcLutch",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4055,14 +4153,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.KTJKExz3slW2KqMyuCoNFAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/03120377.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BKR5E": {
   "url": "https://www.tuontitukku.fi/storage/product_images/3/tuotesivu_sytytystulppangkbkr5e_087295179383_5a95f4e44090_1.webp",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.NF9pENWx1VRHSjOgS1u0PgHaE6&w=500&h=500&c=7",
   "title": "Sytytystulppa NGK BKR5E Sopii mm. Polaris Sportsma",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4072,14 +4172,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.hTeRRU0v0q68PFdiA_b94gAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BKR5E.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "RCB7BB": {
   "url": "https://blacklabelperf.com/cdn/shop/files/6a277914-5ef6-48d8-a5c2-8066ad542d7a.jpg?v=1767032392&width=640",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.oRppp1ckqfmm3Xc3ckMUOAHaHa&w=500&h=500&c=7",
   "title": "PARTS UNLIMITED RCB7B-B Heavy-Duty Battery Battery",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4089,14 +4191,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.SlTl0eOykT2ZoJU7lgNikAHaIC&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/RCB7BB.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "LB05EZ": {
   "url": "https://www.quad-logic.com/wp-content/uploads/2026/04/100-5342-PIC-14-Polaris-Scrambler-Sportsman-Trailblazer-Spark-Plug-Cap-4020129-720x720.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.levfye4sr8AreKRBWCsTmwHaHa&w=500&h=500&c=7",
   "title": "Scrambler 400 Spark Plug Cap (LB05EZ) — Quad Logic",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4106,14 +4210,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.Me0PgFB-v1_tAMWXOQkXrAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/LB05EZ.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "87-4705": {
   "url": "https://www.blrtuning.co/cdn/shop/files/shinko-tires-default-title-shinko-shinko-tire-805-dual-sport-rear-150-70b18-70q-b-bias-tl-versatile-off-road-and-on-road-performance-e805-150-70b18-70q-t-191361317842-38283821449457.jpg?v=1773636419",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.2f2miLb-mTqn-n6BeIaNuAAAAA&w=500&h=500&c=7",
   "title": "SHINKO, Shinko Tire 805 Dual Sport Rear 150/70B18 ",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4123,14 +4229,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.BERM6yUpBpR2D3Oa0dvFNwHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/87-4705.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "87-4730": {
   "url": "https://tokyomods.com/mm5/graphics/00000001/87-4730-0.jpeg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.7g2OnjbaAHO0eJpmdZIm3AHaTS&w=500&h=500&c=7",
   "title": "Shinko 216MX Front Tire 80/100-21 | 87-4730",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4140,14 +4248,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.6CnlWWYh7RazY-qFK1WaRAHaNv&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/87-4730.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "870-1002": {
   "url": "https://aomc.mx/mm5/graphics/00000001/47/870-1002.jpeg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.fwgWXjZTRzRFmY-WHPFTWAAAAA&w=500&h=500&c=7",
   "title": "Sedona MX887IT Front Tire 80/100-21: AOMC.mx",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4157,14 +4267,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.INifsEBAYXAP99MD5pxZWQAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/870-1002.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "58-7108": {
   "url": "https://res.cloudinary.com/dyuctplmh/image/upload/w_800,h_800,q_70,fl_progressive,f_auto/product-source/1556z-AG-XP-10-G2-Antigravity-XP-10-Gen-2-Lithium-Jump-Starter.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.ZGmpekeAYrOt3OmR9h53ogHaHa&w=500&h=500&c=7",
   "title": "Antigravity AG-XP-10-G2: XP-10 Lithium Jump Starte",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4174,14 +4286,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.6d1YjEGA_trWamKIz7tg5QHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/58-7108.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "BPR5ES": {
   "url": "https://www.gardenhirespares.co.uk/media/catalog/product/cache/fcf29b3294734a1494665ec9667b3173/2/1/2135_1.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.ZEoB3th30bLex8cMQnBKoQHaFq&w=500&h=500&c=7",
   "title": "Genuine NGK BPR5ES Spark Plug, Single | GHS",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4191,14 +4305,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.G9S7RRx-crmh7V2ZJkvwCgHaJ4&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/BPR5ES.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "MY-37-10-15": {
   "url": "https://i.ebayimg.com/images/g/WgkAAeSwxChqD2a7/s-l1600.png",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Ay45C-vRb1nlA3QbjYMdEAHaHa&w=500&h=500&c=7",
   "title": "EFX MOTORALLY 37X10R15 8PLY 371015 MY-37-10-15 for",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4208,14 +4324,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.lVJ9cVeUdRyqXrlkBe7e7QHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/MY-37-10-15.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "MA050MT15701210": {
   "url": "https://www.totaloffroad.com/cache/images_ePIM_original_MSAMSA-M50-CLUBBER-20X7-4-ET0-MATTE-BLACK-N-DDT-A1_w650_h650_q80_t1710767656.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.JZ3ZEvlBZfgbS3RESrhQVAHaHa&w=500&h=500&c=7",
   "title": "CLUBBER UTV 15X7 5X4.5 72 +10 M-BLK DDT | #MSA MA0",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4225,14 +4343,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.16QTxjzOE4LmvbGoa0Q3OAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/MA050MT15701210.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "31909-HL4-003": {
   "url": "https://down-my.img.susercontent.com/file/my-11134207-7rasd-mch93roi6w45ad",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.qnuaRCgMG-5tsvFSvFnQ7AHaHa&w=500&h=500&c=7",
   "title": "SILMAR7A9S Honda Nbox JF3 660 NA, Pioneer 1000cc, ",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4242,14 +4362,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.ZQa5_JTGje-jWKSO16vd5wHaEV&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/31909-HL4-003.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "873-0691": {
   "url": "https://www.svspowersports.com/cdn/shop/products/9c89f0c3-6c05-431f-b6ae-410e73e2b0a8_1024x1024.jpg?v=1613930424",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.xImJGO6qkcTQn7cBnJn9VQHaGz&w=500&h=500&c=7",
   "title": "Dunlop GeoMax MX33 Rear Tire - 90/100-18 - 80H - 4",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4259,14 +4381,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.z1iRaocmnTAlnS4wJ77TMQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/873-0691.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "873-1643": {
   "url": "https://aftermarketminis.com/cdn/shop/files/45278503-min.jpg?v=1781555165&width=1445",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.RyUsPmwz7DeD2RftROVjUwHaHa&w=500&h=500&c=7",
   "title": "Dunlop MX54 60/100 14\" Front – Aftermarket Minis",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4276,7 +4400,9 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.5J01FtW8NC3UonsFen3suwHaNy&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/873-1643.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "021.11.008.00.00": {
   "url": "https://amawarehouse.com.au/cdn/shop/files/NGKSparkPlug_829d88fb-4bf0-41b7-bb0a-f938525bcf09_600x.jpg?v=1686721262",
@@ -4300,7 +4426,7 @@
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.ocxBxeKvR3HbzIBjMK02ngAAAA&w=500&h=500&c=7",
   "title": "Dunlop MX53 100/100-18 Rear Dirt Bike Motorcycle T",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4310,14 +4436,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.PklUWJPocOtCkQkX4V_sqgHaNv&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/03130721.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "03120563": {
   "url": "https://cdn11.bigcommerce.com/s-0m9ut/images/stencil/1280x1280/products/656895/854058/ff79-6501d20a18460__59198.1757927872.png?c=2",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Oaxde9wnpJXsOGSdKXijfQHaE7&w=500&h=500&c=7",
   "title": "Dunlop Tire Geomax At82 Front 80/100-21 51M Bias T",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4327,14 +4455,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.1iRG8tDuw1Kvuq0T1XAtWwHaE7&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/03120563.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "CR9EKPA": {
   "url": "https://i.ebayimg.com/images/g/rKgAAeSwrddrI9Q2/s-l960.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIF.lzayBD6uMkav2jsKPO2Mqw&w=500&h=500&c=7",
   "title": "Fits NGK NGK7785 Spark plug CR9EKPA Platinum fits ",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4344,14 +4474,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.tmPmNYz9Cxxj_kiPgE5UTwHaI3&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/CR9EKPA.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "2-LMAR9G": {
   "url": "https://www.fortluft.com/wp-content/uploads/2022/09/NGK92222-1.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.TXWUg8DnXgi469S37c7oogHaIV&w=500&h=500&c=7",
   "title": "NGK 92222 (LMAR9G) Spark Plug – FORTLUFT Auto Part",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4361,14 +4493,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.ZRJv-XHysQjQ5mPwwaFSJQHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/2-LMAR9G.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "2-BR8ES-S": {
   "url": "https://eeuroparts.com/images/product/3961-box.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.qtOPXdiR7jZjXpZaiWTmvwHaHa&w=500&h=500&c=7",
   "title": "NGK 3961 Spark Plug | eEuroparts",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4378,14 +4512,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.qgp79MmpIRvyi6y5P1UyMwHaHe&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/2-BR8ES-S.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T2500590": {
   "url": "https://www.youlesmotorcycles.com/images/detailed/11146/T2500590_1_20240109_2331_47109.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.li0gTl4nONVlJv6EfZPA0gHaHa&w=500&h=500&c=7",
   "title": "BATTERY, 12V, 10AH YT12BBS CT12BBS - T2500590 - Yo",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4395,14 +4531,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.EuUcqrOWUn9XO3p9Q3pDZgHaKe&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T2500590.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T2500592": {
   "url": "https://triumph-kiev.com.ua/wp-content/uploads/2023/08/t2500592-1-768x768.webp",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.AXcFBGvrd2a5dfp9qigvZAHaHa&w=500&h=500&c=7",
   "title": "Triumph Україна | Мотоцикли на будь-який смак",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4412,14 +4550,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.mK_8AJPdTSzOh4-A2Y10gQHaDt&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T2500592.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T2502450": {
   "url": "https://www.adeptpowersports.com/oem-parts/images/part/0000767452.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.OZLMpwCi0BuWmOV1-K-5DQHaDt&w=500&h=500&c=7",
   "title": "Triumph T2502450 - Battery, 20Ah - Adept Powerspor",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4429,14 +4569,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.R4FugNdfVGGbSWUxlVtqDAHaHa&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T2502450.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T1290023": {
   "url": "https://www.youlesmotorcycles.com/images/thumbnails/500/500/detailed/2589/T1290023_1_20240109_2331_13225.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.Mbs8R7CEhjaphkSYB_uWSgHaHa&w=500&h=500&c=7",
   "title": "SPARK PLUG NGK CR9EK - T1290023 - Youles Motorcycl",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4446,14 +4588,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.k_KysNvojpgjSXS71u2OQgAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T1290023.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T1290180": {
   "url": "https://shop-ps.pogliani.com/33132-large_default/candela-dpr7ea-9-originale-t1290180-triumph-rocket-iii-classic-roadster-touring.jpg",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.e3wDQwvz2pFFgsDdTJQq3gHaJo&w=500&h=500&c=7",
   "title": "Candela dpr7ea-9 originale t1290180 Triumph Rocket",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4463,14 +4607,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.w7DKpxulqErbe_aMMX2IQAHaJJ&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T1290180.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "T1295151": {
   "url": "https://www.worldoftriumph.com/cdn/shop/files/20250108_160621_800x.jpg?v=1738584615",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.H6KjvcnzeWLLZZIfVgW_AQHaCV&w=500&h=500&c=7",
   "title": "T1295151 Spark Plug Iridium Triumph Genuine Part –",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4480,14 +4626,16 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.iTD4_QgCh-6_pi23Kb_ihQHaFE&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/T1295151.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "60439093000": {
   "url": "https://ktmdirect.co.uk/cdn/shop/products/60439093000-KTMsparkplugM12X1.25_1000x.jpg?v=1646906781",
   "thumb": "https://tse1.mm.bing.net/th?id=OIP.TZdYYH6M_k0iroPEtCMO2wHaHa&w=500&h=500&c=7",
   "title": "KTM Spark Plug M12X1.25 60439093000 | KTM Direct",
   "confidence": "high",
-  "status": "found",
+  "status": "applied",
   "alts": [
    [
     null,
@@ -4497,7 +4645,9 @@
     null,
     "https://tse1.mm.bing.net/th?id=OIP.VHoda5vhKXtgsCIDJqggkQAAAA&w=500&h=500&c=7"
    ]
-  ]
+  ],
+  "image": "img/60439093000.jpg",
+  "applied_at": "2026-12-19 12:59"
  },
  "2-CR8EK": {
   "url": "https://i.ebayimg.com/images/g/I6AAAOSwmtJXaVHZ/s-l1600.jpg",
